@@ -6,7 +6,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/309086899?s=280&v=4" width="110px" style="border-radius:50%" alt="SasiSystems Logo" />
 
-<h1>🚀 SasiSystems</h1>
+<h1>🚀 Project Systems</h1>
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Building+Enterprise-Grade+AI+Systems;Multi-Agent+Platforms+%26+Intelligent+Automation;Shipping+Production-Ready+AI+Products;54%2B+Repositories+and+Counting&font=Fira%20Code&center=true&width=650&height=45&color=58A6FF&vCenter=true&size=22" alt="Typing animation" />
 
